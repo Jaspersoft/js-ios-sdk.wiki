@@ -9,7 +9,7 @@
 </head>
 <body>
 
-(https://github.com/Jaspersoft/js-ios-sdk/wiki/start)
+(https://github.com/Jaspersoft/js-ios-sdk/wiki/start)<br>
 (https://github.com/Jaspersoft/js-ios-app/blob/master/LICENSE.txt)
 
 <header id="top_header">
