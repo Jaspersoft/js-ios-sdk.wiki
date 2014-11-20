@@ -1,4 +1,4 @@
-- Home
+- [Home](Home)
 - Getting started
 - How to use
 - Licences
