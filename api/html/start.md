@@ -10,13 +10,7 @@
 <body>
 
 (https://github.com/Jaspersoft/js-ios-sdk/wiki/start)
- <frameset rows="80,*" cols="*">
-   <frame src="top.html" name="topFrame" scrolling="no" noresize>
-   <frameset cols="80,*">
-     <frame src="left.html" name="leftFrame" scrolling="no" noresize>
-     <frame src="https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#html" name="mainFrame">
-   </frameset>
- </frameset>
+(https://github.com/Jaspersoft/js-ios-app/blob/master/iTunesArtwork)
 
 <header id="top_header">
 <div id="library" class="hideInXcode">
