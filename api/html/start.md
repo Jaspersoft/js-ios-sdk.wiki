@@ -11,6 +11,7 @@
 
 (https://github.com/Jaspersoft/js-ios-app/blob/master/LICENSE.txt)
 
+(https://github.com/Jaspersoft/js-ios-app/blob/feature/newui_v20/api/doc/index.html)
 <header id="top_header">
 <div id="library" class="hideInXcode">
 
