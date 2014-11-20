@@ -1,5 +1,5 @@
 - [Home](Home)
 - [Getting started](Getting started)
 - [How to use](How to use)
-- [api](start)
+- [api](https://github.com/Jaspersoft/js-ios-app/blob/feature/newui_v20/api/doc/index.html)
 - Licences
