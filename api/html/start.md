@@ -10,7 +10,7 @@
 <body>
 
 (https://github.com/Jaspersoft/js-ios-sdk/wiki/start)<br>
-(http://aleksandrdakhno.github.io/demo_app/)
+(https://github.com/Jaspersoft/js-ios-app/blob/master/LICENSE.txt)
 
 <header id="top_header">
 <div id="library" class="hideInXcode">
