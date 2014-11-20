@@ -1,1 +1,1 @@
-Welcome to the js-ios-sdk wiki!
+Welcome to the Jaspersoft Mobile SDK for iOS the toolkit you can use to develop native iOS applications to execute and view reports from your phone or tablet using the Jaspersoft Mobile SDK for iOS.
