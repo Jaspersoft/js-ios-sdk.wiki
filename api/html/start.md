@@ -8,8 +8,14 @@
 <meta name="generator" content="appledoc 2.2 (build 963)" />
 </head>
 <body>
+ <frameset rows="80,*" cols="*">
+   <frame src="top.html" name="topFrame" scrolling="no" noresize>
+   <frameset cols="80,*">
+     <frame src="left.html" name="leftFrame" scrolling="no" noresize>
+     <frame src="https://github.com/Jaspersoft/js-ios-app" name="mainFrame">
+   </frameset>
+ </frameset>
 
-[Some Link](https://github.com/Jaspersoft/js-ios-app)
 <header id="top_header">
 <div id="library" class="hideInXcode">
 
