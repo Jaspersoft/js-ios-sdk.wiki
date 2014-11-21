@@ -7,7 +7,7 @@ The JasperMobile for iOS application is built using this SDK. The source for tha
 Jaspersoft Mobile SDK for iOS is a set of Objective-C classes and UI components to easily connect and consume the services provided by JasperReports Server using the REST API (available in JasperReports Server 4.2.0 or greater).
 The SDK is divided in three groups of classes:
 
-* JSClient, which includes all the classes to interact with the JasperReports Server REST API
-* JSUIComponents, a set of view controllers to navigate, explore and view resources and reports
-* JSInputControls, a complete set of custom table cell implementations to render input controls provided by JasperReports Server to run a report.
+* **JSClient**, which includes all the classes to interact with the JasperReports Server REST API
+* **JSUIComponents**, a set of view controllers to navigate, explore and view resources and reports
+* **JSInputControls**, a complete set of custom table cell implementations to render input controls provided by JasperReports Server to run a report.
 The following figure provides a high level view of the content of the development kit. 
