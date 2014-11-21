@@ -1,1 +1,1 @@
-Link to api
+[API Documentation (develop)](http://jaspersoft.github.io/js-ios-sdk/)
