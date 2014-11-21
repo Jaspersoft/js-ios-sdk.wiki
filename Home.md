@@ -1,4 +1,4 @@
-# Welcome to the Jaspersoft Mobile SDK for iOS the toolkit you can use to develop native iOS applications to execute and view reports from your phone or tablet using the Jaspersoft Mobile SDK for iOS.
+Welcome to the Jaspersoft Mobile SDK for iOS the toolkit you can use to develop native iOS applications to execute and view reports from your phone or tablet using the Jaspersoft Mobile SDK for iOS.
 
 The interaction with JasperReports Server is based on the new REST APIs that come with JasperReports Server 4.2.
 
