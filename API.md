@@ -1,1 +1,1 @@
-[current version API Documentation (1.9)](http://jaspersoft.github.io/js-ios-sdk/version_1_9/)
+[API Documentation (1.9)](http://jaspersoft.github.io/js-ios-sdk/version_1_9/)
