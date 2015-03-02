@@ -1,5 +1,5 @@
 - [Home](Home)
 - [Getting started](Getting started)
 - [How to use](How to use)
-- [start](api)
+- [API](API)
 - Licences
