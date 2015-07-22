@@ -22,7 +22,7 @@ along with Jaspersoft Mobile SDK for iOS. If not, see
 <http://www.gnu.org/licenses/lgpl>.
 
 
-THIRD PARTY COMPONENTS
+## THIRD PARTY COMPONENTS
 -------------------------------
 This software includes third party software subject to the associated copyrights, as follows:
 - [RestKit](http://restkit.org/) v0.23.0 (Apache v2.0)
