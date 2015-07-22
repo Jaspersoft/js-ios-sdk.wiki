@@ -24,9 +24,9 @@ You just created the pod file and opened it using Xcode! Ready to add some conte
 
 Copy and paste the following lines into the window:
 ```
-    source 'https://github.com/CocoaPods/Specs.git'
-    platform :ios, '7.0'
-    pod 'JaspersoftSDK', :git => 'https://github.com/Jaspersoft/js-ios-sdk.git', :tag => '2.0.1'
+source 'https://github.com/CocoaPods/Specs.git'
+platform :ios, '7.0'
+pod 'JaspersoftSDK', :git => 'https://github.com/Jaspersoft/js-ios-sdk.git', :tag => '2.0.1'
 ```
 > You shouldn’t use TextEdit to edit the pod file because TextEdit likes to replace standard quotes with more graphically appealing quotes. This can cause CocoaPods to get confused and display errors, so it’s best to just use Xcode or another programming text editor.
 
@@ -41,6 +41,7 @@ From now on, be sure to always open the generated Xcode workspace (`.xcworkspace
     $ open <YourProjectName>.xcworkspace
 
 > If you run into any issues with a CocoaPods based installation out of the box the most likely cause is that project or target contains configuration that is overriding the settings provided via CocoaPods. CocoaPods works by adding a `.xcconfig` file that contains configuration aggregated from the Pods you have installed. If you augment these configuration settings within your target, you have to be sure to include the `$(inherited)` value to pick up the values provided by CocoaPods.
+
 > Please be check the following settings for overridden configuration and add the `$(inherited)` if necessary:
 
 1. **OTHER_LDFLAGS**
