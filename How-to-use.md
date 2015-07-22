@@ -1,1 +1,1 @@
-use cases
+After installing, everything's in place for you to start using JaspersoftSDK. Just #import the headers for the classes you need and get to it!
