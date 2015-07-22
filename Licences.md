@@ -21,9 +21,7 @@ You should have received a copy of the GNU Lesser General Public License
 along with Jaspersoft Mobile SDK for iOS. If not, see 
 <http://www.gnu.org/licenses/lgpl>.
 
-
-## THIRD PARTY COMPONENTS
--------------------------------
+## Third Party Components
 This software includes third party software subject to the associated copyrights, as follows:
 - [RestKit](http://restkit.org/) v0.23.0 (Apache v2.0)
 - [ServerReachability](https://github.com/ogubariev/ServerReachability) v0.0.1 (MIT)
