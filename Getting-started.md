@@ -22,11 +22,12 @@ Project dependencies to be managed by CocoaPods are specified in a file called `
 
 You just created the pod file and opened it using Xcode! Ready to add some content to the empty pod file?
 
-Copy and paste the following lines into the TextEdit window:
+Copy and paste the following lines into the window:
+```
     source 'https://github.com/CocoaPods/Specs.git'
     platform :ios, '7.0'
     pod 'JaspersoftSDK', :git => 'https://github.com/Jaspersoft/js-ios-sdk.git', :tag => '2.0.1'
-
+```
 > You shouldn’t use TextEdit to edit the pod file because TextEdit likes to replace standard quotes with more graphically appealing quotes. This can cause CocoaPods to get confused and display errors, so it’s best to just use Xcode or another programming text editor.
 
 ## Step 3: Install Dependencies
