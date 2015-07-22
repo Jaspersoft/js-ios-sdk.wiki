@@ -23,8 +23,8 @@ along with Jaspersoft Mobile SDK for iOS. If not, see
 
 ## Third Party Components
 This software includes third party software subject to the associated copyrights, as follows:
-- [RestKit](http://restkit.org/) v0.23.0 (Apache v2.0)
-- [ServerReachability](https://github.com/ogubariev/ServerReachability) v0.0.1 (MIT)
+- [RestKit v0.24.1](https://github.com/RestKit/RestKit/releases/tag/v0.24.1) - Distributed by Apache Licence v2.0
+- [ServerReachability v0.0.1](https://github.com/ogubariev/ServerReachability/releases/tag/0.0.1) Distributed by MIT Licence
 
 The text of licenses for the above software is included with the
 Jaspersoft Mobile SDK for iOS package, in the /licenses folder.
