@@ -2,4 +2,4 @@
 - [Getting started](Getting started)
 - [How to use](How to use)
 - [API](API)
-- [Licences](Licances)
+- [Licences](Licences)
