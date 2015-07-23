@@ -40,7 +40,7 @@ From now on, be sure to always open the generated Xcode workspace (`.xcworkspace
 
     $ open <YourProjectName>.xcworkspace
 
-## Step 4: Dive In!
+## Step 4: It's All!
 
 At this point, everything's in place for you to start using JaspersoftSDK. Just `#import` the headers for the classes you need and get to it!
 
