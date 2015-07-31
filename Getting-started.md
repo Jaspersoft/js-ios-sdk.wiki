@@ -27,6 +27,27 @@ Copy and paste the following lines into the window:
 source 'https://github.com/CocoaPods/Specs.git'
 platform :ios, '7.0'
 pod 'JaspersoftSDK', :git => 'https://github.com/Jaspersoft/js-ios-sdk.git', :tag => '2.0.1'
+post_install do |installer_representation|
+  installer_representation.project.targets.each do |target|
+    if target.name == "Pods-JaspersoftSDK"
+      target.build_configurations.each do |config|
+        if config.build_settings['GCC_PREPROCESSOR_DEFINITIONS']
+          config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] |= ['$(inherited)']
+        elsif
+          config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] ||= ['$(inherited)']
+        end
+
+        if config.name == 'Debug'
+          config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] |= ['__DEBUG__']
+        elsif config.name == 'Adhoc'
+          config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] |= ['__ADHOC__']
+        elsif config.name == 'Release'
+          config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] |= ['__RELEASE__']
+        end      
+      end
+    end
+  end
+end
 ```
 > You shouldn’t use TextEdit to edit the pod file because TextEdit likes to replace standard quotes with more graphically appealing quotes. This can cause CocoaPods to get confused and display errors, so it’s best to just use Xcode or another programming text editor.
 
