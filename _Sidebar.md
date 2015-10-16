@@ -3,3 +3,4 @@
 - [How to use](How to use)
 - [API](API)
 - [Licenses](Licenses)
+- [End-user license agreement](End-user license agreement)
