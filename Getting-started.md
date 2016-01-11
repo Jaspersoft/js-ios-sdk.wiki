@@ -26,7 +26,7 @@ Copy and paste the following lines into the window:
 ```
 source 'https://github.com/CocoaPods/Specs.git'
 platform :ios, '7.0'
-pod 'JaspersoftSDK', :git => 'https://github.com/Jaspersoft/js-ios-sdk.git',  :tag => '2.3-beta', :subspecs => ['JSCore', 'JSSecurity', 'JSReportExtention']
+pod 'JaspersoftSDK', :git => 'https://github.com/Jaspersoft/js-ios-sdk.git',  :tag => '2.3', :subspecs => ['JSCore', 'JSSecurity', 'JSReportExtention']
 
 post_install do |installer_representation|
   installer_representation.project.targets.each do |target|
@@ -51,8 +51,10 @@ post_install do |installer_representation|
 end
 
 ```
-> Also, you can use follow subspecs: JSCore, JSSecurity and JSReportExtention. You should remove from subspecs list unneeded subspecs.
-
+> Also, you can use follow subspecs: JSCore, JSSecurity and JSReportExtention. You should remove from subspecs list unneeded subspecs. 
+```
+pod 'JaspersoftSDK', :git => 'https://github.com/Jaspersoft/js-ios-sdk.git',  :tag => '2.3', **:subspecs => ['JSCore', 'JSSecurity', 'JSReportExtention']**
+```
 > You shouldn’t use TextEdit to edit the pod file because TextEdit likes to replace standard quotes with more graphically appealing quotes. This can cause CocoaPods to get confused and display errors, so it’s best to just use Xcode or another programming text editor.
 
 ## Step 3: Install Dependencies
