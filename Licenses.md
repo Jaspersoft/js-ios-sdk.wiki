@@ -13,7 +13,7 @@ along with TIBCO Jaspersoft Mobile SDK for iOS.
 
 ## Third Party Components
 This software includes third party software subject to the associated copyrights, as follows:
-- [RestKit v0.24.1](https://github.com/RestKit/RestKit/releases/tag/v0.24.1) - Distributed by Apache License v2.0.
-- [ServerReachability v0.0.2](https://github.com/ogubariev/ServerReachability/releases/tag/0.0.2) - Distributed by MIT License.
+- [AFNetworking v3.0.4](https://github.com/AFNetworking/AFNetworking) - Distributed by MIT License.
+- [EasyMapping v0.16.1](https://github.com/lucasmedeirosleite/EasyMapping) - Distributed by MIT License.
 
 The text of licenses for the above software is included with the Jaspersoft Mobile SDK for iOS package, in the /licenses folder.
