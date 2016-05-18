@@ -4,3 +4,4 @@
 - [API](API)
 - [Licenses](Licenses)
 - [End-user license agreement](End-user license agreement)
+- [What's new](What's new)
