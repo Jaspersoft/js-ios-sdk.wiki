@@ -6,30 +6,30 @@
 • Bug Fixes.
 
 **iOS SDK v2.3**
-• Added new Hight Level API for working with reports (running, saving ... ).
-• Added API for scheduling reports.
-• Added API for working with content resources.
-• Bug Fixes.
+* Added new Hight Level API for working with reports (running, saving ... ).
+* Added API for scheduling reports.
+* Added API for working with content resources.
+* Bug Fixes.
 
 **iOS SDK v2.2**
-• Added report options support.
-• Added generics.
-• Bug Fixes.
+* Added report options support.
+* Added generics.
+* Bug Fixes.
 
 **iOS SDK v2.1.1**
-• Extend authentication logic to add ability use POST requests.
-• Bug Fixes.
+* Extend authentication logic to add ability use POST requests.
+* Bug Fixes.
 
 **iOS SDK v2.1**
-• Added encrypting password for authorization.
-• Fixed security issues.
-• Bug Fixes.
+* Added encrypting password for authorization.
+* Fixed security issues.
+* Bug Fixes.
 
 **iOS SDK v2.0.1**
-• Corrected sending locale to server.
-• Added support for recent views.
-• Added support for thumbnails.
-• Bug Fixes.
+* Corrected sending locale to server.
+* Added support for recent views.
+* Added support for thumbnails.
+* Bug Fixes.
 
 **iOS SDK v2.0.0**
 * Added request redirects handling through JSRequest instance property redirectAllowed.
