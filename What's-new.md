@@ -3,7 +3,7 @@
 * Added markupType support for report execution.
 * Added ReportComponents support for report viewing.
 * Improved scheduling. Corrected mapping for JSScheduleTrigger and JSScheduleMetadata.
-• Bug Fixes.
+* Bug Fixes.
 
 **iOS SDK v2.3**
 * Added new Hight Level API for working with reports (running, saving ... ).
