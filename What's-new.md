@@ -1,4 +1,4 @@
-** iOS SDK v2.5**
+**iOS SDK v2.5**
 * Migrate from RestKIT to AFNetworking&EasyMapping. We got following benefits.
 * Added markupType support for report execution.
 * Added ReportComponents support for report viewing.
