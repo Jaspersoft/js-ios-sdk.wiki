@@ -12,7 +12,7 @@
 * Fixed issue with cancelling of report saving process.
 * Fixed issue with authentication via HTTPs protocol.
 * Fixed issue with SDK localization.
-* Fixed some other issues.
+* Bug Fixes.
 
 **iOS SDK v2.5**
 * Migrate from RestKIT to AFNetworking&EasyMapping. We got following benefits.
