@@ -13,7 +13,7 @@ along with TIBCO Jaspersoft Mobile SDK for iOS.
 
 ## Third Party Components
 This software includes third party software subject to the associated copyrights, as follows:
-- [AFNetworking v3.0.4](https://github.com/AFNetworking/AFNetworking) - Distributed by MIT License.
-- [EasyMapping v0.16.1](https://github.com/lucasmedeirosleite/EasyMapping) - Distributed by MIT License.
+- [AFNetworking v3.1.0](https://github.com/AFNetworking/AFNetworking) - Distributed by MIT License.
+- [EasyMapping v0.17.0](https://github.com/lucasmedeirosleite/EasyMapping) - Distributed by MIT License.
 
 The text of licenses for the above software is included with the Jaspersoft Mobile SDK for iOS package, in the /licenses folder.
