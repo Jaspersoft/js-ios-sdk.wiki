@@ -1,3 +1,19 @@
+**iOS SDK v2.6**
+* Added support for Token-based authentication:
+- support SSO- authentication;
+- support pre- authentication authorization;
+- added loading Roles and organizations from JRS for correct Pre-authentication token generating.
+* Extended JSReport abilities:
+- added ReportBookmarks support;
+- added ReportParts support;
+- added ReportAnchors support;
+- added Report Search support.
+* Added DashboardExtention to SDK for support Dshboard Export feature.
+* Fixed issue with cancelling of report saving process.
+* Fixed issue with authentication via HTTPs protocol.
+* Fixed issue with SDK localization.
+* Fixed some other issues.
+
 **iOS SDK v2.5**
 * Migrate from RestKIT to AFNetworking&EasyMapping. We got following benefits.
 * Added markupType support for report execution.
