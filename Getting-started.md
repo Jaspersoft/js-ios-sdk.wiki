@@ -1,6 +1,6 @@
 This is a guide to help developers get up to speed with TIBCO Jaspersoft Mobile SDK. It is geared primarily towards anyone who is new to Mac or iOS development, or has not worked extensively with 3rd-party libraries before.
 
-The recommended approach for installing JaspersoftSDK for building application is via the [CocoaPods](http://cocoapods.org/) package manager, as it provides flexible dependency management and dead simple installation. For best results, it is recommended that you install via **CocoaPods >= 0.19.1g** and **Git >= 1.8.0**.
+The recommended approach for installing JaspersoftSDK for building application is via the [CocoaPods](http://cocoapods.org/) package manager, as it provides flexible dependency management and dead simple installation. For best results, it is recommended that you install via **the latest version of CocoaPods** and **Git >= 1.8.0**.
 
 ## Step 1: Download CocoaPods
 
@@ -26,7 +26,7 @@ Copy and paste the following lines into the window:
 ```
 source 'https://github.com/CocoaPods/Specs.git'
 platform :ios, '7.0'
-pod 'JaspersoftSDK', :git => 'https://github.com/Jaspersoft/js-ios-sdk.git',  :tag => '2.3', :subspecs => ['JSCore', 'JSSecurity', 'JSReportExtention']
+pod 'JaspersoftSDK', :git => 'https://github.com/Jaspersoft/js-ios-sdk.git',  :tag => '2.6', :subspecs => ['JSCore', 'JSSecurity', 'JSReportExtention', 'JSDashboardExtention']
 
 post_install do |installer_representation|
   installer_representation.pods_project.targets.each do |target|
@@ -51,9 +51,9 @@ post_install do |installer_representation|
 end
 
 ```
-> Also, you can use follow subspecs: JSCore, JSSecurity and JSReportExtention. You should remove from subspecs list unneeded subspecs in the row: 
+> Also, you can use follow subspecs: JSCore, JSSecurity, JSReportExtention and JSDashboardExtention. You should remove from subspecs list unneeded subspecs in the row: 
 ```
-pod 'JaspersoftSDK', :git => 'https://github.com/Jaspersoft/js-ios-sdk.git',  :tag => '2.3', :subspecs => ['JSCore', 'JSSecurity', 'JSReportExtention']
+pod 'JaspersoftSDK', :git => 'https://github.com/Jaspersoft/js-ios-sdk.git',  :tag => '2.6', :subspecs => ['JSCore', 'JSSecurity', 'JSReportExtention', 'JSDashboardExtention']
 ```
 > You shouldn’t use TextEdit to edit the pod file because TextEdit likes to replace standard quotes with more graphically appealing quotes. This can cause CocoaPods to get confused and display errors, so it’s best to just use Xcode or another programming text editor.
 
