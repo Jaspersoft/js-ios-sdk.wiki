@@ -1,8 +1,8 @@
 **iOS SDK v2.6**
 * Added support for Token-based authentication:
-*- support SSO- authentication;
-*- support pre- authentication authorization;
-*- added loading Roles and organizations from JRS for correct Pre-authentication token generating.
+* - support SSO- authentication;
+* - support pre- authentication authorization;
+* - added loading Roles and organizations from JRS for correct Pre-authentication token generating.
 * Extended JSReport abilities:
 - added ReportBookmarks support;
 - added ReportParts support;
