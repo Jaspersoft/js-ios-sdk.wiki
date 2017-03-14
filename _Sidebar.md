@@ -1,6 +1,6 @@
 - [Home](Home)
-- [Getting started](Getting started)
-- [How to use](How to use)
+- [Getting\ started](Getting started)
+- (How to use)
 - [API](API)
 - [Licenses](Licenses)
 - [End-user license agreement](End-user license agreement)
