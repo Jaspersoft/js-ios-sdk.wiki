@@ -1,3 +1,5 @@
+[API Documentation (2.6)](http://jaspersoft.github.io/js-ios-sdk/version_2_6/)
+***
 [API Documentation (2.5)](http://jaspersoft.github.io/js-ios-sdk/version_2_5/)
 ***
 [API Documentation (2.3)](http://jaspersoft.github.io/js-ios-sdk/version_2_3/)
